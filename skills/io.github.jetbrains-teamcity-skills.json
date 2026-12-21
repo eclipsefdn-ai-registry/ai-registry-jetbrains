@@ -6,6 +6,7 @@
     "path": [
       "skills/migrate-to-teamcity",
       "skills/teamcity-cli",
+      "skills/teamcity-diagnostics",
       "skills/teamcity-first-green-build",
       "skills/teamcity-intellij",
       "skills/teamcity-migrate-remaining-gha",

@@ -3,6 +3,13 @@
   "date": "2026-08-11",
   "source": {
     "url": "https://github.com/Kotlin/kotlin-agent-skills.git",
-    "path": "skills/*"
+    "path": [
+      "skills/kotlin-backend-jpa-entity-mapping",
+      "skills/kotlin-tooling-agp9-migration",
+      "skills/kotlin-tooling-cocoapods-spm-migration",
+      "skills/kotlin-tooling-immutable-collections-0-5-x-migration",
+      "skills/kotlin-tooling-java-to-kotlin",
+      "skills/kotlin-tooling-native-build-performance"
+    ]
   }
 }
